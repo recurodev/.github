@@ -33,7 +33,7 @@ There's nothing to install or maintain. Just an API and a dashboard.
 Scheduling a job takes one API call:
 
 ```bash
-curl -X POST https://app.recuro.dev/api/jobs \
+curl -X POST https://app.recurohq.com/api/jobs \
   -H "Authorization: Bearer $API_TOKEN" \
   -d '{
     "queue": "emails",
@@ -50,4 +50,4 @@ Recuro is for developers who want reliable scheduled HTTP jobs without the opera
 
 ---
 
-*Recuro is currently in early access. Visit [recuro.dev](https://recuro.dev) to join the waitlist.*
+*Recuro is currently in early access. Visit [RecuroHQ.Com](https://recurohq.com) to join the waitlist.*
